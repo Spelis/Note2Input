@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "note2input",
+  "version": "${version}",
+  "name": "Note2Input",
+  "description": "Turns notes from your microphone into input",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/note2input/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "eu.projnull.spelis.note2input.client.DataGenerator"
+    ],
+    "client": [
+      "eu.projnull.spelis.note2input.client.Client"
+    ],
+    "main": [
+      "eu.projnull.spelis.note2input.Main"
+    ],
+    "modmenu": [
+      "eu.projnull.spelis.note2input.config.ConfigScreen"
+    ]
+  },
+  "mixins": [
+    "note2input.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

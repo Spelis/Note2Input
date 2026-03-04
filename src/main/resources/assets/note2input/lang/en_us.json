@@ -1,0 +1,21 @@
+{
+  "key.look_left": "Look Left",
+  "key.look_right": "Look Right",
+  "key.look_up": "Look Up",
+  "key.look_down": "Look Down",
+
+  "config.note2input.title": "Note2Input Settings",
+
+  "config.note2input.category.general": "General",
+  "config.note2input.category.keys": "Keybindings",
+
+  "config.note2input.enable": "Enable Mod",
+  "config.note2input.input_threshold": "Input Threshold",
+  "config.note2input.feedback_threshold": "Feedback Threshold",
+  "config.note2input.gain": "Gain",
+
+  "config.note2input.input_device": "Input Device",
+  "config.note2input.output_device": "Feedback Output Device",
+
+  "config.note2input.note_to_key": "Bind for %s"
+}
